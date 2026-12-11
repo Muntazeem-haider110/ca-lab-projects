@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"C:/Users/Muntazeem/Downloads/ALU.v" \
+"C:/Users/Muntazeem/Downloads/ALU_1bit.v" \
+"C:/Users/Muntazeem/Downloads/FullAdder_1bit.v" \
+"C:/Users/Muntazeem/Downloads/FullSubtractor_1bit.v" \
+"C:/Users/Muntazeem/Downloads/SLL_1bit.v" \
+"C:/Users/Muntazeem/Downloads/SRL_1bit.v" \
+"C:/Users/Muntazeem/Downloads/ALU_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

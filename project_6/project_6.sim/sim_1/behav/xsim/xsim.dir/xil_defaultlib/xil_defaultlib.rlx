@@ -1,0 +1,12 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Muntazeem/Downloads/ALU.v,1791361922,verilog,,C:/Users/Muntazeem/Downloads/ALU_1bit.v,,ALU,,,,,,,,
+C:/Users/Muntazeem/Downloads/ALU_1bit.v,1791361923,verilog,,C:/Users/Muntazeem/Downloads/FullAdder_1bit.v,,ALU_1bit,,,,,,,,
+C:/Users/Muntazeem/Downloads/ALU_tb.v,1791361930,verilog,,,,ALU_tb,,,,,,,,
+C:/Users/Muntazeem/Downloads/FullAdder_1bit.v,1791361924,verilog,,C:/Users/Muntazeem/Downloads/FullSubtractor_1bit.v,,FullAdder_1bit,,,,,,,,
+C:/Users/Muntazeem/Downloads/FullSubtractor_1bit.v,1791361925,verilog,,C:/Users/Muntazeem/Downloads/SLL_1bit.v,,FullSubtractor_1bit,,,,,,,,
+C:/Users/Muntazeem/Downloads/SLL_1bit.v,1791361927,verilog,,C:/Users/Muntazeem/Downloads/SRL_1bit.v,,SLL_1bit,,,,,,,,
+C:/Users/Muntazeem/Downloads/SRL_1bit.v,1791361929,verilog,,C:/Users/Muntazeem/Downloads/ALU_tb.v,,SRL_1bit,,,,,,,,
+D:/computer architecture/project_6/project_6.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

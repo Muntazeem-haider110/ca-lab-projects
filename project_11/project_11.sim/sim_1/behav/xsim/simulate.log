@@ -1,0 +1,21 @@
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+PASS          PC reset got=0x00000000
+PASS         PC load 4 got=0x00000004
+PASS       PCAdder 4+4 got=0x00000008
+PASS     PC load 0x100 got=0x00000100
+PASS     PCAdder 0x100 got=0x00000104
+PASS      PC async rst got=0x00000000
+PASS        Branch +16 got=0x00000050
+PASS         Branch -4 got=0x0000003c
+PASS         Mux sel=0 got=0xaaaa0000
+PASS         Mux sel=1 got=0x0000bbbb
+PASS           I lw +4 got=0x00000004
+PASS           I lw -4 got=0xfffffffc
+PASS            S sw 8 got=0x00000008
+PASS          B beq +8 got=0x00000008
+PASS          B beq -4 got=0xfffffffc
+PASS       R-type -> 0 got=0x00000000
+------------------------------------------
+ALL TASK 1 TESTS PASSED
+$finish called at time : 48 ns : File "C:/Users/Muntazeem/Downloads/lab 11/tb_Task1.v" Line 66

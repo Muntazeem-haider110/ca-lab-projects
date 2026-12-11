@@ -1,0 +1,46 @@
+Vivado Simulator 2020.1
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: E:/.xinstall/Vivado/2020.1/bin/unwrapped/win64.o/xelab.exe -wto 8035713fb8064588889201f90bff552e --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_fib_behav xil_defaultlib.tb_fib xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/riscv_core.v" Line 2. Module riscv_core(INIT_FILE="task2_fib.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/pc.v" Line 2. Module pc doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/imem.v" Line 3. Module imem(INIT_FILE="task2_fib.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/control.v" Line 6. Module control doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/immgen.v" Line 3. Module immgen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/regfile.v" Line 2. Module regfile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu_control.v" Line 2. Module alu_control doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu.v" Line 3. Module alu doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/branch_logic.v" Line 2. Module branch_logic doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/mmio.v" Line 6. Module mmio doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/dmem.v" Line 2. Module dmem doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/riscv_core.v" Line 2. Module riscv_core(INIT_FILE="task2_fib.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/pc.v" Line 2. Module pc doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/imem.v" Line 3. Module imem(INIT_FILE="task2_fib.hex") doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/control.v" Line 6. Module control doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/immgen.v" Line 3. Module immgen doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/regfile.v" Line 2. Module regfile doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu_control.v" Line 2. Module alu_control doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu.v" Line 3. Module alu doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/branch_logic.v" Line 2. Module branch_logic doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/mmio.v" Line 6. Module mmio doesn't have a timescale but at least one module in design has a timescale.
+WARNING: [XSIM 43-4099] "C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/dmem.v" Line 2. Module dmem doesn't have a timescale but at least one module in design has a timescale.
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.imem(INIT_FILE="task2_fib.hex")
+Compiling module xil_defaultlib.control
+Compiling module xil_defaultlib.immgen
+Compiling module xil_defaultlib.regfile
+Compiling module xil_defaultlib.alu_control
+Compiling module xil_defaultlib.alu
+Compiling module xil_defaultlib.branch_logic
+Compiling module xil_defaultlib.dmem
+Compiling module xil_defaultlib.mmio
+Compiling module xil_defaultlib.riscv_core(INIT_FILE="task2_fib....
+Compiling module xil_defaultlib.tb_fib
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_fib_behav

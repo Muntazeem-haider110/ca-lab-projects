@@ -1,0 +1,18 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu_control.v,,alu,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu_control.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/branch_logic.v,,alu_control,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/branch_logic.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/control.v,,branch_logic,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/control.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/dmem.v,,control,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/dmem.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/imem.v,,dmem,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/imem.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/immgen.v,,imem,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/immgen.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/mmio.v,,immgen,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/mmio.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/pc.v,,mmio,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/pc.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/regfile.v,,pc,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/regfile.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/riscv_core.v,,regfile,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/riscv_core.v,1796109468,verilog,,C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/sim/tb_fib.v,,riscv_core,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/sim/tb_fib.v,1796109468,verilog,,,,tb_fib,,,,,,,,
+C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/sim/tb_new_instr.v,1796109468,verilog,,,,tb_new_instr,,,,,,,,
+D:/computer architecture/project_ca/project_ca.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

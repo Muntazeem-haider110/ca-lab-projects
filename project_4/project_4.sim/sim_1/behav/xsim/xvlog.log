@@ -1,0 +1,13 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/AddressDecoder.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AddressDecoder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/DataMemory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module DataMemory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/top_memory_system.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module addressDecoderTop
+INFO: [VRFC 10-311] analyzing module mem_test_fsm
+INFO: [VRFC 10-311] analyzing module leds
+INFO: [VRFC 10-311] analyzing module switches
+INFO: [VRFC 10-311] analyzing module debouncer
+INFO: [VRFC 10-311] analyzing module top_memory_system
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/computer architecture/project_4/project_4.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

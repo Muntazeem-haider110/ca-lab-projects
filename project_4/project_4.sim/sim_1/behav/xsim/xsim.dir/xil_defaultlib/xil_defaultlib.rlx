@@ -1,0 +1,8 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/AddressDecoder.v,1792573264,verilog,,C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/DataMemory.v,,AddressDecoder,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/DataMemory.v,1792573264,verilog,,C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/top_memory_system.v,,DataMemory,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab 8/Lab 8/top_memory_system.v,1792573264,verilog,,,,addressDecoderTop;debouncer;leds;mem_test_fsm;switches;top_memory_system,,,,,,,,
+D:/computer architecture/project_4/project_4.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

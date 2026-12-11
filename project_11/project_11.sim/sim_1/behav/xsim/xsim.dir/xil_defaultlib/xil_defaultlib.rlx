@@ -1,0 +1,7 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Muntazeem/Downloads/lab 11/AllDesign_Combined.v,1795514510,verilog,,C:/Users/Muntazeem/Downloads/lab 11/tb_Task1.v,,ALU;ALUControl;BranchAdder;ControlUnit;DataMemory;ImmGen;InstructionMemory;Mux2;PCAdder;ProgramCounter;RegisterFile;TopLevelProcessor,,,,,,,,
+C:/Users/Muntazeem/Downloads/lab 11/tb_Task1.v,1795514510,verilog,,,,tb_Task1,,,,,,,,
+D:/computer architecture/project_11/project_11.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

@@ -1,0 +1,10 @@
+0.7
+2020.1
+May 27 2020
+20:09:33
+C:/Users/Muntazeem/Downloads/ALU_top.v,1791878164,verilog,,C:/Users/Muntazeem/Downloads/Lab07_files/RF_ALU_FSM.v,,ALU_top,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab07_files/RF_ALU_FSM.v,1791877249,verilog,,C:/Users/Muntazeem/Downloads/Lab07_files/RegisterFile.v,,RF_ALU_FSM,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab07_files/RF_ALU_FSM_tb.v,1791877249,verilog,,,,RF_ALU_FSM_tb,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab07_files/RegisterFile.v,1791877249,verilog,,C:/Users/Muntazeem/Downloads/Lab07_files/RegisterFile_tb.v,,RegisterFile,,,,,,,,
+C:/Users/Muntazeem/Downloads/Lab07_files/RegisterFile_tb.v,1791877249,verilog,,,,RegisterFile_tb,,,,,,,,
+D:/computer architecture/project_2/project_2.sim/sim_1/behav/xsim/glbl.v,1590624368,verilog,,,,glbl,,,,,,,,

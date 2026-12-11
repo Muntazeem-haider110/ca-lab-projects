@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"C:/Users/Muntazeem/Downloads/lab 11/AllDesign_Combined.v" \
+"C:/Users/Muntazeem/Downloads/lab 11/tb_Task1.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

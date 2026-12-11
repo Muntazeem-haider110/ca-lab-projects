@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/alu_control.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/branch_logic.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/control.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/dmem.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/imem.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/immgen.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/mmio.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/pc.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/regfile.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/rtl/riscv_core.v" \
+"C:/Users/Muntazeem/Downloads/ca project/riscv_project/riscv_project/sim/tb_fib.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

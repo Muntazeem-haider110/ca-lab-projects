@@ -1,0 +1,33 @@
+Vivado Simulator 2020.1
+Time resolution is 1 ps
+[PASS] 0  after reset: leds = 0, readData = 0
+[PASS] 1a write to address 10 enables only the data memory
+[PASS] 1b data memory writes did not touch the LEDs
+[PASS] 2a read of address 10 enables only the data memory
+[PASS] 2b DM[10]  = deadbeef
+[PASS] 2c DM[0]   = a5a5a5a5
+[PASS] 2d DM[256] = 0f0f0f0f
+[PASS] 2e DM[511] = 12345678
+[PASS] 2f readData returns to 0 when no read is active
+[PASS] 3  DM[10] overwritten = cafef00d
+[PASS] 4a write to address 528 enables only the LED interface
+[PASS] 4b leds = beef (upper 16 bits of writeData ignored)
+[PASS] 4c write to address 767 -> leds = 1234
+[PASS] 4d DM[10] still cafef00d after LED writes
+[PASS] 4e DM[16] still 0 (LED write did not alias into memory)
+[PASS] 4f DM[255] still 0
+[PASS] 5a read of address 848 enables only the switch interface
+[PASS] 5b switches read = 0000a55a
+[PASS] 5c readData returns to 0 after the switch read
+[PASS] 5d read of address 1023 -> 00001234
+[PASS] 6a write to the switch range enables nothing
+[PASS] 6b leds unchanged by write to switch range
+[PASS] 6c DM[288] unchanged by write to switch range
+[PASS] 6d read of the LED range enables nothing
+[PASS] 6e read of the LED range returns 0
+[PASS] 7  address bit 10 is ignored (write to 1034 landed in DM[10])
+[PASS] 8  reset cleared the LEDs
+[DONE] 9  decoder checked for all 16 (select, read, write) combinations
+
+MemorySystem_tb: ALL TESTS PASSED
+$finish called at time : 386 ns : File "C:/Users/Muntazeem/Downloads/Lab_8_Complete/Lab_8/MemorySystem_tb.v" Line 275

@@ -1,0 +1,7 @@
+Exception at PC 0x00007FFA9CC8FFFD
+Printing stacktrace...
+
+Exception at PC 0x00007FFB9EB9EE51
+Another exception occurred while writing back trace, hence exiting
+Exception at PC 0x00007FFA9CCBC4E0
+Another exception occurred while writing back trace, hence exiting
